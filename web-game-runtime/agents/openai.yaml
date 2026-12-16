@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Game Runtime"
+  short_description: "Diagnose loading, input and frame pacing in browser games"
+  default_prompt: "Use $web-game-runtime to trace missed frames in this browser game."
