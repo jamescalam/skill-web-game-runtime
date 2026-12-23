@@ -7,6 +7,12 @@ and this skill adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-23
+
+### Added
+
+- An explainer space, shown on the skill's page: live demos of a freeze, a cold start, frame timing and a signed difference.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
@@ -18,5 +24,6 @@ and this skill adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 - Bisecting a render bug with URL switches and signed on/off diffs, and splitting code from assets.
 - Headless WebGPU notes: a null first adapter, black screenshots, and timing gated on submitted work.
 
-[unreleased]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.0.0...HEAD
+[unreleased]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/jamescalam/skill-web-game-runtime/releases/tag/v1.0.0
