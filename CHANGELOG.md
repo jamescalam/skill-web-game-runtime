@@ -7,6 +7,12 @@ and this skill adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-30
+
+### Added
+
+- Choosing a renderer: TSL and `WebGPURenderer` from day one for a new three.js game, and a measured move for an existing one.
+
 ## [1.0.1] - 2026-12-23
 
 ### Added
@@ -24,6 +30,7 @@ and this skill adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 - Bisecting a render bug with URL switches and signed on/off diffs, and splitting code from assets.
 - Headless WebGPU notes: a null first adapter, black screenshots, and timing gated on submitted work.
 
-[unreleased]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.0.1...HEAD
+[unreleased]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/jamescalam/skill-web-game-runtime/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/jamescalam/skill-web-game-runtime/releases/tag/v1.0.0

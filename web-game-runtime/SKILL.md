@@ -7,6 +7,15 @@ license: MIT
 
 Follow one frame from input through simulation to presentation. Preserve the project's renderer and update model unless measurements identify a reason to change them.
 
+## Choose the renderer before writing effects
+
+- **New three.js game:** write custom effects in its shader language (TSL) from day one and draw with `WebGPURenderer`. One version then runs on WebGPU and falls back to WebGL 2.
+- **Know what the fallback covers.** `WebGPURenderer` can't run `ShaderMaterial`, `RawShaderMaterial` or `onBeforeCompile` patches, on either backend. An existing game with custom GLSL needs those rewritten first: count them before promising a date.
+- **Existing game:** rewrite its slowest effect first, on a page of its own. Match the stills, then time the old code, the new code on WebGPU and the new code on the WebGL 2 fallback. Don't expect the switch alone to speed up per-pixel work.
+- **Check edge smoothing early.** WebGPU offers 1 or 4 samples, not 2. three.js can turn a request for 2 into none without a warning, so compare the edges and time 4 samples or a post-process pass.
+- **Check nothing is missing before believing a faster time.** An effect that silently fails to draw looks like a win.
+- **Keep the old renderer live** until pictures match and both backends are at least as fast on the players' hardware.
+
 ## Get to the first playable frame
 
 - Test a cold navigation at the deployed path. Record the first failed resource, content type, decoding error or shader error. An HTML fallback returned with status 200 can masquerade as a broken model.
